@@ -8,9 +8,9 @@
   },
   "devDependencies": {
     "eslint": "^8.57.1",
-    "eslint-config-prettier": "^10.1.9",
-    "prettier": "^3.10.1",
-    "web-ext": "^10.8.0"
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
+    "web-ext": "^10.10.0"
   },
   "webExt": {
     "sourceDir": "src/"
